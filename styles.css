@@ -1,0 +1,10 @@
+body{font-family:Arial;margin:0;background:#f4f6f9}
+header{background:#003366;color:#fff;text-align:center;padding:20px}
+.container{max-width:1500px;margin:auto;padding:20px}
+.card{background:#fff;padding:20px;margin-bottom:20px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+input,select,button{padding:10px;border:1px solid #ccc;border-radius:5px}
+button{background:#003366;color:#fff;cursor:pointer}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #ddd;padding:8px;text-align:center}
+th{background:#003366;color:white}

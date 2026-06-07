@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boletería Completa</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><h1>Sistema de Venta de Pasajes</h1></header>
+
+<div class="container">
+
+<div class="card">
+<h2>Cargar Boleto</h2>
+<form id="formulario" class="grid">
+<input id="numero" placeholder="N° Boleto" required>
+<input type="date" id="fechaVenta" required>
+<input type="date" id="fechaViaje" required>
+
+<select id="horario" required>
+<option value="">Horario</option>
+<option>12:30 Santa Elena → Paraná</option>
+<option>18:15 Santa Elena → Paraná</option>
+<option>16:00 Paraná → Santa Elena</option>
+<option>22:00 Paraná → Santa Elena</option>
+</select>
+
+<select id="origen" required><option value="">Origen</option></select>
+<select id="destino" required><option value="">Destino</option></select>
+
+<input id="chofer" placeholder="Chofer">
+<input id="vehiculo" placeholder="Vehículo">
+<input type="number" id="importe" placeholder="Importe" required>
+
+<select id="medioPago" required>
+<option value="">Medio de Pago</option>
+<option>Efectivo</option>
+<option>Transferencia</option>
+<option>Débito</option>
+<option>Crédito</option>
+<option>Mercado Pago</option>
+</select>
+
+<input id="comision" readonly placeholder="Comisión 10%">
+<button type="submit">Guardar</button>
+</form>
+</div>
+
+<div class="card"><h2>Filtros</h2>
+<input type="date" id="filtroFecha">
+<input type="text" id="filtroBoleto" placeholder="N° boleto">
+<button onclick="filtrar()">Filtrar</button>
+<button onclick="mostrarTodos()">Mostrar Todo</button>
+</div>
+
+<div class="card">
+<h2>Boletos</h2>
+<table><thead><tr>
+<th>Boleto</th><th>F. Venta</th><th>F. Viaje</th><th>Horario</th>
+<th>Origen</th><th>Destino</th><th>Chofer</th><th>Vehículo</th>
+<th>Importe</th><th>Pago</th><th>Comisión</th><th></th>
+</tr></thead><tbody id="tabla"></tbody></table>
+</div>
+
+<div class="card"><h2>Totales Generales</h2>
+<p>Total Vendido: $<span id="tv">0</span></p>
+<p>Total Comisión: $<span id="tc">0</span></p>
+</div>
+
+<div class="card"><h2>Resumen Diario</h2>
+<table><tbody id="resumen"></tbody></table>
+</div>
+
+<div class="card"><h2>Ocupación por Servicio</h2>
+<table><tbody id="ocupacion"></tbody></table>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
